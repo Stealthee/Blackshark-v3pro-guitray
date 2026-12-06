@@ -1,5 +1,18 @@
 # Blackshark-v3pro-guitray
 
+> ## ⚠️ This project is no longer maintained. Use **[Lynapse2](https://github.com/Stealthee/Lynapse2)** instead.
+>
+> Lynapse2 replaces this tray app for the Razer BlackShark V3 / V3 Pro on Linux. It does everything
+> this project did (EQ, mic EQ, sidetone, THX Spatial Audio, ANC, ULL, game/chat mix, power settings),
+> and it can run the headset without the openrazer `razerkraken` kernel driver.
+>
+> **→ https://github.com/Stealthee/Lynapse2**
+>
+> This repository is archived and kept read-only for reference. Please open new issues and
+> pull requests on Lynapse2.
+
+---
+
 GTK4 control panel + system tray for the **Razer BlackShark V3 / V3 Pro** headsets on
 Linux. Controls the openrazer `razerkraken` driver's sysfs attributes — headphone EQ
 (5 profile slots, 10 bands), mic EQ with 4 presets, sidetone, THX Spatial Audio, ANC /
